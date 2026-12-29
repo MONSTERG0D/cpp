@@ -13,7 +13,7 @@ int occ(int arr[],int size,int i){
     return occ(arr,size,i+1);
 }
 int main(){
-    int arr[5]={1,2,3,4,5};
+    int arr[5]={1,2,3,2,5};
     cout << occ(arr,5,0) << endl;
     return 0;
 }
