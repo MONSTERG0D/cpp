@@ -1,0 +1,13 @@
+#include<iostream>
+using namespace std;
+
+int main (){
+    int rows;
+    int cols;
+     int **matrix = new *int[rows];
+     for (int i = 0 ; i<rows; i++){
+        matrix[i]= new *arr[rows]
+     }
+
+    return 0;
+}
